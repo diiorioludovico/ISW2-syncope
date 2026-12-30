@@ -11,3 +11,5 @@ maven-eclipse.xml
 .vscode
 node_modules
 **/checkstyle.cache
+/documentazione
+*.md

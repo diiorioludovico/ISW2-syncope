@@ -36,6 +36,7 @@ under the License.
   <properties>
     <rootpom.basedir>${basedir}/../../..</rootpom.basedir>
     <antlr4.visitor>true</antlr4.visitor>
+    <maven.build.cache.skipCache>true</maven.build.cache.skipCache>
   </properties>
 
   <dependencies>
